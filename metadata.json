@@ -1,0 +1,12 @@
+{
+  "name": "EcoSort AI",
+  "description": "An intelligent waste segregation system that uses AI to identify waste types from images and provide proper disposal instructions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Image Recognition",
+    "Waste Classification",
+    "Disposal Guidelines"
+  ]
+}
